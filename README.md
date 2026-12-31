@@ -53,9 +53,9 @@ Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, 
   </tr>
     <tr>
     <td><strong>Portfolio</strong> <code>Public</code></td>
-    <td>Conception et réalisation d’un portfolio responsive, bilingue et animé, avec des cartes de projets interactives. (Html5, Css3, Javascript vanilla).</td>
+    <td>Conception et réalisation d’un portfolio responsive, bilingue et animé, avec des cartes de projets interactives. (HTML5, CSS3, JavaScript vanilla).</td>
     <td align="center" nowrap>
-        <a href="https://github.com/TRICHEREAUludovic/TRICHEREAUludovic.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/badges/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./img/badges/github-light.svg" /><img src="./img/badges/github-dark.svg" alt="Dépôt GitHub Portfolio personnel" height="36" /></picture></a><br/>
+        <a href="https://github.com/TRICHEREAUludovic/TRICHEREAUludovic.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/badges/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./img/badges/github-light.svg" /><img src="./img/badges/github-dark.svg" alt="Dépôt GitHub Portfolio personnel" height="22" /></picture></a><br/>
         <a href="https://TRICHEREAUludovic.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/badges/en-ligne-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./img/badges/en-ligne-light.svg" /><img src="./img/badges/en-ligne-dark.svg" alt="Site en ligne Portfolio personnel" height="22" /></picture></a>
     </td>
   </tr>
@@ -82,13 +82,14 @@ Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, 
   </tr>
 </table>
 
-> [!NOTE] Trois autres projets complètent ma vitrine : une startpage "local first" hebergé sur un raspberry pi 5 `en cours de developpement`, un site e-commerce client sur mesure `(privé)` et un gabarit de CV statique responsive hébergé sur GitHub Pages `(privé)`.
+> [!NOTE]
+> Trois autres projets complètent ma vitrine : une startpage « local-first » hébergée sur un Raspberry Pi 5 (*en cours de développement*), un site e-commerce client sur mesure (*privé*) et un gabarit de CV statique responsive hébergé sur GitHub Pages (*privé*).
 
 ---
 
 ## Statistiques GitHub
 
-![Stats de TRICHEREAUludovic](https://github-readme-stats.vercel.app/api?username=TRICHEREAUludovic&theme=radical&show_icons=true&hide_border=true&count_private=true) 
+![Stats de TRICHEREAUludovic](https://github-readme-stats.vercel.app/api?username=TRICHEREAUludovic&theme=radical&show_icons=true&hide_border=true&count_private=true)
 
 ![Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TRICHEREAUludovic&theme=radical)
 
@@ -105,7 +106,6 @@ Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, 
 
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=github.com/TRICHEREAUludovic)
 ![GitHub followers](https://img.shields.io/github/followers/TRICHEREAUludovic?style=flat&label=followers&color=green)
-![GitHub User's stars](https://img.shields.io/github/stars/TRICHEREAUludovic?style=flat&label=stars&color=yellow)
 
 <p align="center"> 
 <img src="./img/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="emoji" height="30"> 
