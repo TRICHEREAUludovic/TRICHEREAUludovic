@@ -55,8 +55,8 @@ Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, 
     <td><strong>Portfolio</strong> <code>Public</code></td>
     <td>Conception et réalisation d’un portfolio responsive, bilingue et animé, avec des cartes de projets interactives. (Html5, Css3, Javascript vanilla).</td>
     <td align="center" nowrap>
-        <a href="https://github.com/TRICHEREAUludovic/TRICHEREAUludovic.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/badges/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./img/badges/github-light.svg" /><img src="./img/badges/github-dark.svg" alt="Dépôt GitHub Cinedelices" height="22" /></picture></a><br/>
-        <a href="https://TRICHEREAUludovic.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/badges/en-ligne-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./img/badges/en-ligne-light.svg" /><img src="./img/badges/en-ligne-dark.svg" alt="Site en ligne Cinedelices" height="22" /></picture></a>
+        <a href="https://github.com/TRICHEREAUludovic/TRICHEREAUludovic.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/badges/github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./img/badges/github-light.svg" /><img src="./img/badges/github-dark.svg" alt="Dépôt GitHub Portfolio personnel" height="36" /></picture></a><br/>
+        <a href="https://TRICHEREAUludovic.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/badges/en-ligne-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./img/badges/en-ligne-light.svg" /><img src="./img/badges/en-ligne-dark.svg" alt="Site en ligne Portfolio personnel" height="22" /></picture></a>
     </td>
   </tr>
   <tr>
