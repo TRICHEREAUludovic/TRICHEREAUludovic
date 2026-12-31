@@ -93,6 +93,9 @@ Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, 
 
 ![Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TRICHEREAUludovic&theme=radical)
 
+![Stats de TRICHEREAUludovic](images/carte-globale.svg)
+![Used Languages](images/carte-langages.svg)
+
 ---
 
 <p align="center">
