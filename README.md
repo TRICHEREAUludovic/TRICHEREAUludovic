@@ -89,11 +89,8 @@ Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, 
 
 ## Statistiques GitHub
 
-![Stats de TRICHEREAUludovic](https://github-readme-stats.vercel.app/api?username=TRICHEREAUludovic&theme=radical&show_icons=true&hide_border=true&count_private=true)
+![Stats de TRICHEREAUludovic](images/carte-globale.svg)  
 
-![Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TRICHEREAUludovic&theme=radical)
-
-![Stats de TRICHEREAUludovic](images/carte-globale.svg)
 ![Used Languages](images/carte-langages.svg)
 
 ---
