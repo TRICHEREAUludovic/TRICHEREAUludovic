@@ -89,9 +89,9 @@ Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, 
 
 ## Statistiques GitHub
 
-![Stats de TRICHEREAUludovic](images/carte-globale.svg)  
+![Stats de TRICHEREAUludovic](img/stats/carte-globale.svg)  
 
-![Used Languages](images/carte-langages.svg)
+![Used Languages](img/stats/carte-langages.svg)
 
 ---
 

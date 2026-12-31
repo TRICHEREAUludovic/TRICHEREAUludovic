@@ -16,6 +16,7 @@ jobs:
         with:
           image-file: img/stats/carte-globale.svg
           colors: dark
+          locale: fr
           hide-keys: languages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -24,6 +25,7 @@ jobs:
         with:
           image-file: img/stats/carte-langages.svg
           colors: dark
+          locale: fr
           hide-keys: "general, contributions, repositories"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
