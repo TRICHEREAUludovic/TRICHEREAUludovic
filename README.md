@@ -5,7 +5,7 @@
 
 # 👋 Hello, moi c'est Ludovic
 
-**Développeur web et mobile basé en France**  
+**Développeur web Full Stack basé en France**  
 
 Après 23 ans dans l'industrie automobile et une reconversion chez **O'clock**, je conçois des applications complètes, fiables et claires. J'aime comprendre un besoin métier concret et le transformer en interface simple à utiliser.
 
